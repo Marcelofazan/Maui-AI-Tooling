@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AI_Assistente.MainPage"
+             Title="Assistente IA"
+             BackgroundColor="#F3F4F6">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="12" RowSpacing="10">
+
+        <!-- 1. Sugestões Rápidas -->
+        <ScrollView Grid.Row="0" Orientation="Horizontal" HorizontalScrollBarVisibility="Never">
+            <HorizontalStackLayout Spacing="8">
+                <Button Text="💰 Lucro nos últimos 7 dias"
+                        Clicked="OnSugestaoClicked"
+                        BackgroundColor="White"
+                        TextColor="#1F2937"
+                        BorderColor="#D1D5DB"
+                        BorderWidth="1"
+                        CornerRadius="16"
+                        FontSize="12"
+                        Padding="12,6" />
+
+                <Button Text="🔧 Revisões pendentes"
+                        Clicked="OnSugestaoClicked"
+                        BackgroundColor="White"
+                        TextColor="#1F2937"
+                        BorderColor="#D1D5DB"
+                        BorderWidth="1"
+                        CornerRadius="16"
+                        FontSize="12"
+                        Padding="12,6" />
+
+                <Button Text="📊 Resumo do mês"
+                        Clicked="OnSugestaoClicked"
+                        BackgroundColor="White"
+                        TextColor="#1F2937"
+                        BorderColor="#D1D5DB"
+                        BorderWidth="1"
+                        CornerRadius="16"
+                        FontSize="12"
+                        Padding="12,6" />
+            </HorizontalStackLayout>
+        </ScrollView>
+
+        <!-- 2. Área de Mensagens do Chat -->
+        <ScrollView x:Name="ScrollChat" Grid.Row="1">
+            <VerticalStackLayout x:Name="LayoutMensagens" Spacing="10" Padding="2,4">
+                <!-- Mensagem inicial de boas-vindas -->
+                <Border StrokeShape="RoundRectangle 12"
+                        BackgroundColor="White"
+                        StrokeThickness="0"
+                        Padding="12"
+                        HorizontalOptions="Start"
+                        MaximumWidthRequest="320">
+                    <Label Text="Olá! Pergunte sobre seu lucro líquido por período ou revisões pendentes dos seus veículos."
+                           TextColor="#1F2937"
+                           FontSize="14"
+                           LineBreakMode="WordWrap" />
+                </Border>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- 3. Barra Inferior de Entrada -->
+        <VerticalStackLayout Grid.Row="2" Spacing="6">
+            <HorizontalStackLayout x:Name="LayoutCarregando" IsVisible="False" Spacing="8" Padding="4,0">
+                <ActivityIndicator IsRunning="True" Color="#2563EB" HeightRequest="18" WidthRequest="18" />
+                <Label Text="Consultando seus dados..." TextColor="#6B7280" FontSize="12" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                <Border Grid.Column="0"
+                        StrokeShape="RoundRectangle 12"
+                        BackgroundColor="White"
+                        Stroke="#D1D5DB"
+                        StrokeThickness="1"
+                        Padding="10,2">
+                    <Entry x:Name="EntPergunta"
+                           Placeholder="Ex: Quanto lucrei essa semana?"
+                           PlaceholderColor="#9CA3AF"
+                           TextColor="#111827"
+                           FontSize="14"
+                           ReturnType="Send"
+                           Completed="OnEnviarClicked" />
+                </Border>
+
+                <Button x:Name="BtnEnviar"
+                        Grid.Column="1"
+                        Text="Enviar"
+                        Clicked="OnEnviarClicked"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        Padding="18,0" />
+            </Grid>
+        </VerticalStackLayout>
+
+    </Grid>
+</ContentPage>
