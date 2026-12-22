@@ -1,9 +1,10 @@
+
 ## 🤖 Maui-AI-Tooling
 Assistente conversacional para motoristas de aplicativo e entregadores, capaz de consultar **dados reais** (lucro líquido por período e revisões pendentes) diretamente no banco de dados **MySQL** utilizando **Function Calling (Tools)** com **Google Gemini** via SDK OpenAI.
 
 #### 🎨 Demonstração do Projeto
 <!-- Substitua pelo link da imagem/GIF do seu novo chat -->
-<img width="700" height="350" alt="AIAssistenteChat" src="https://github.com" />
+<img width="700" height="350" alt="Assistente_IA_Calling" src="https://github.com/user-attachments/assets/28d32307-9698-4d8b-a95e-6b2909373fbc" />
 
 #### 💬 Requisitos do Projeto
 - Conta no **Google AI Studio** para geração da chave de API (`Gemini:ApiKey`).
