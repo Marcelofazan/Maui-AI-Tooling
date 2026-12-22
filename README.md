@@ -7,9 +7,8 @@ Assistente conversacional para motoristas de aplicativo e entregadores, capaz de
 <img width="700" height="350" alt="Assistente_IA_Calling" src="https://github.com/user-attachments/assets/28d32307-9698-4d8b-a95e-6b2909373fbc" />
 
 #### 💬 Requisitos do Projeto
+- Para executar a aplicação é necessário executar o Script do MySQL.
 - Conta no **Google AI Studio** para geração da chave de API (`Gemini:ApiKey`).
-- **.NET SDK** instalado (Backend ASP.NET Core e .NET MAUI).
-- Servidor **MySQL** ativo com as tabelas `Veiculo`, `ManutencaoRevisao` e `Movimentacao`.
 
 ---
 
